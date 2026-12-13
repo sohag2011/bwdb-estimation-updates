@@ -1,0 +1,470 @@
+{
+  "format": 1,
+  "note": "Automatic alerts from official websites. Not checked by the publisher; rates are added to the apps only through the signed feed.",
+  "checked": "2026-12-13T10:39:47.020Z",
+  "sources": [
+    {
+      "id": "bwdb",
+      "department": "BWDB",
+      "name": "BWDB – কাজের মূল্য তালিকা (সিডিউল অফ রেট)",
+      "url": "https://www.bwdb.gov.bd/archive-category/016",
+      "ok": true,
+      "checked": "2026-12-13T10:39:47.020Z",
+      "entries": 27
+    },
+    {
+      "id": "bwdb-notice",
+      "department": "BWDB",
+      "name": "BWDB – নোটিশ বোর্ড (রেট সংক্রান্ত)",
+      "url": "https://www.bwdb.gov.bd/notice",
+      "ok": true,
+      "checked": "2026-12-13T10:39:47.020Z",
+      "entries": 32
+    },
+    {
+      "id": "rhd",
+      "department": "RHD",
+      "name": "RHD – রেট শিডিউল",
+      "url": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "ok": true,
+      "checked": "2026-12-13T10:39:47.020Z",
+      "entries": 8
+    },
+    {
+      "id": "pwd",
+      "department": "PWD",
+      "name": "PWD – Schedule of Rates",
+      "url": "https://www.pwd.gov.bd/",
+      "ok": false,
+      "checked": "2026-12-13T10:39:47.020Z",
+      "error": "fetch failed – DEPTH_ZERO_SELF_SIGNED_CERT – self-signed certificate"
+    },
+    {
+      "id": "lged",
+      "department": "LGED",
+      "name": "LGED – Schedule of Rates",
+      "url": "https://www.lged.gov.bd/",
+      "ok": false,
+      "checked": "2026-12-13T10:39:47.020Z",
+      "error": "fetch failed – DEPTH_ZERO_SELF_SIGNED_CERT – self-signed certificate"
+    }
+  ],
+  "items": [
+    {
+      "id": "3bf53dc2d6130f32",
+      "source": "bwdb-notice",
+      "department": "BWDB",
+      "title": "বর্তমান দর তফসিল বহির্ভূত কোন আইটেম প্রাক্কলনে ব্যবহারের অনুমতি ও আইটেম এর বিশ্লেষণী দর অনুমোদন সংক্রান্ত নং ৪০",
+      "date": "2023-10-04",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/13572.pdf",
+      "page": "https://www.bwdb.gov.bd/notice",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "7aa1fff2da57c846",
+      "source": "bwdb-notice",
+      "department": "BWDB",
+      "title": "বাপাউবো এর রেইট শিডিউল হালনাগাদ এবং নন-শিডিউল আইটেম সমূহের রেইট ভেটিং প্রসঙ্গে নং-১৩৪",
+      "date": "2021-02-02",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/7730.pdf",
+      "page": "https://www.bwdb.gov.bd/notice",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "3e65a3106962678b",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "BWDB Standard Schedule of Rates এর এলিমেন্ট কোড 60-417 এর দর হালনাগাদকরণ প্রসঙ্গে নং-৮৯৩",
+      "date": "2020-11-05",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/7056.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "845628c7cfb9239e",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "Survey কাজের জন্য নতুন আইটেম সমূহ BWDB Standard Schedule of Rates এ সংযোজন",
+      "date": "2019-09-25",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/4898.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "9e3314fada33ed50",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "Typical Design of Site Office - Type D (BWDB)",
+      "date": "2019-09-12",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/4832.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "8a47e56a8e3bf79f",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "ANALYSIS TEMPLATE REPORT",
+      "date": "2019-09-02",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/4772.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "d41563b8f4ccfe77",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "BWDB Standard Schedule of Rates Manual, Vol-1",
+      "date": "2019-07-07",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/4548.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "ebe938b4f65538f2",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "item rate supply of geobag for emergency work",
+      "date": "2019-04-07",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/4123.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "c57ade7b9161c34b",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "Standard Schedule of Rate Dreding",
+      "date": "2019-04-04",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/4113.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "7db45f37c8edae0e",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "আইটেম রেট Emergency Work ২০১৯",
+      "date": "2019-03-14",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/4016.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "778db1fad29b1537",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "Top Page Preface and Contributors",
+      "date": "2019-02-12",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/3867.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "0c1f404feb21d1a0",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "2 Technical Specifications With Toc And Abbreviations Final",
+      "date": "2019-02-12",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/3865.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "0117ceb40e8c610c",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "Schedule Rate Volume-1_July-2018",
+      "date": "2019-02-12",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/3864.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "c5016a1de01f1176",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "Schedule Analysis Template 18-11-2018",
+      "date": "2018-11-18",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/3866.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "cc1a48fef14c1af1",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "BWDB Standard Schedule of Rates Volume-I",
+      "date": "2018-07-31",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/2890.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "6a8ac5a75a56a56a",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "বাপাউবোর ইজারাযোগ্য জমি/জলাশয়/বসতবাড়ী প্রভৃতির ইজারা/ব্যবহার মূল্য, ২০১২",
+      "date": "2012-01-09",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/1641.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "2c725dda608d29c3",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "BWDB Standard Schedule of Rates 2022 _revised rate of 4 basic materials",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/12170.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "64b0bda4a2ed6ece",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "বাংলাদেশ পানি উন্নয়ন বোর্ড দর তফসিল (schedule of Rates) -২০২২ সংক্রান্ত নং-৬২০",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/11104.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "27fb25a39ff8171b",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "বাপাউবো এর রেইট শিডিউল হালনাগাদ প্রসঙ্গে নং-০২",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/7950.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "f631e5cb0f705599",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "Geotextile Rate Change_23.08.17_01",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/1708.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "49adef613d592545",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "9. Geobag Price, change on July 02, 2015",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/372.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "be2a7de049678b4c",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "8. Labour Charge for Hand Placing of Geo bag",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/371.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "574a3c6e05a3b236",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "7. Analysis Template",
+      "url": "https://www.bwdb.gov.bd/archive/others/354.zip",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "8a348bf462def784",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "6. Item Description",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/353.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "0399de8b5c1409d9",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "5. Modification of Different size of Geo-bag on 07 July 2014",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/352.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "00c3842183721d64",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "4. Further Modification of 250 kg Geo-bag Size on 29 September 2014",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/351.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "51923b484f7d5345",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "3. Modification of Item No 40-495-10 to 40-495-50, Dumping geo-bag by Engine boat/barge/pontoon",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/350.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "ef985a9917d73f3f",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "2. Addition of ITEM",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/349.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "3bb72bf54e5b5465",
+      "source": "bwdb",
+      "department": "BWDB",
+      "title": "1. Addition of ITEM",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/348.pdf",
+      "page": "https://www.bwdb.gov.bd/archive-category/016",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "729c01cddac16bb2",
+      "source": "bwdb-notice",
+      "department": "BWDB",
+      "title": "নতুন/পুনআহবানকৃত সকল দরপত্রের ক্ষেত্রে হালনাগাদ রেট সিডিউল অনুসরণ নং-১০৩",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/12594.pdf",
+      "page": "https://www.bwdb.gov.bd/notice",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "b2b2762c59641ebc",
+      "source": "bwdb-notice",
+      "department": "BWDB",
+      "title": "বাপাউবোর অধিগ্রহনকৃত/মালিকনাধীন সামরিক অব্যবহৃত জমির ইজারা/ব্যবহার মূল্য তালিকা নং-২১৩ , তারিখঃ১৪ ডিসেম্বর ২০২২",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/12348.pdf",
+      "page": "https://www.bwdb.gov.bd/notice",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "f9014809857e3138",
+      "source": "bwdb-notice",
+      "department": "BWDB",
+      "title": "Circular_ Dredger Division _Rate Schedule",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/985.pdf",
+      "page": "https://www.bwdb.gov.bd/notice",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "ac0be2f665baf6b3",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "সিডিউল অব রেটস",
+      "url": "https://rhd.gov.bd/ScheduleOfRates/login/login.asp",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "94d92bd068181dfd",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "রেট শিডিউল ২০২২ (হালনাগাদ মার্চ-২০২৩)",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rhd/2024/12/e0b81b89d5724b66bc6f564998facf8b.pdf",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "b0c6a49fe4e845b1",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "রেট শিডিউল ২০১৯",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rhd/2024/12/0891e1278c474a9882956df7491a6300.pdf",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "aa7b6f243c5c5457",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "রেট শিডিউল ২০১৮",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rhd/2024/12/1e7d426812ff41fc8ee78fc13b2fba3e.pdf",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "01a7aacde4883196",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "রেট শিডিউল ২০১৫",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rhd/2024/12/4c87d1e1bc024d529a3b7d2248ac7236.pdf",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "d24074b80c221359",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "রেট শিডিউল ২০১১",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rhd/2024/12/dbf8669dde9c4e429a429a7c07f229e2.pdf",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "810ca9910e34bd92",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "২০২৫-২০২৬ অর্থ বছরের জন্য ফেরি নির্মাণ বিভাগ, ঢাকার আওতাধীন বিভিন্ন ফেরি, পন্টুন ও গ্যাংওয়ে নির্মাণ/পুনর্বাসন ও সরবরাহ কাজে ব্যবহৃত এম.এস প্লেট ও এম.এস এ্যাংগেল এর বর্তমান বাজার দর যাচাই করে প্রাক্কলি",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rhd/2024/12/6f1df3ea5d9049308193a3d646c3b5e1.pdf",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    },
+    {
+      "id": "7f9624722867eefb",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "ফেরি নির্মাণ বিভাগ, ঢাকার আওতাধীন বিভিন্ন ফেরি, পন্টুন ও গ্যাংওয়ে নির্মাণ/পুনর্বাসন ও সরবরাহ কাজে ব্যবহৃত এম.এস প্লেট ও এম.এস এ্যাংগেল এর বর্তমান বাজার দর যাচাই করে প্রাক্কলিত দর নির্ধারণ।",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rhd/2024/12/b662da1cf8d4451a86d376f262914f8e.pdf",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-13T10:39:47.020Z",
+      "baseline": true
+    }
+  ]
+}

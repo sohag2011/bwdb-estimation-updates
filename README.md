@@ -13,6 +13,8 @@ Served by GitHub Pages at `https://sohag2011.github.io/bwdb-estimation-updates/f
 | `feed.json.sig` | Ed25519 signature of `feed.json` by the owner's key. The apps reject a feed without a valid signature. |
 | `circulars/` | PDF of each rule / circular / guideline (estimation, estimate committee, e-GP/CPTU) |
 | `ratepacks/` | Rate-schedule packs (`ueem-rate-pack/1` JSON), one file per department and version |
+| `watch/` | Automatic watch of the official rate pages (BWDB, PWD, LGED, RHD): `sources.json`, `watch.mjs`, result `news.json` |
+| `.github/workflows/watch.yml` | Runs the watch every 6 hours; opens an issue for each new find |
 | `.gitattributes` | Keeps every file byte-for-byte, so signatures and SHA-256 checks stay valid |
 
 ## Feed format 1
@@ -78,3 +80,11 @@ Rules the apps enforce:
 4. After 1–2 minutes, use **Check the published feed** in the tool.
 
 > The current `feed.json` is the unsigned empty starting skeleton. The apps report "not signed" until the first publication with the tool.
+
+## Automatic watch of official websites
+
+- Every 6 hours, GitHub Actions runs `node watch/watch.mjs`. It reads the pages listed in `watch/sources.json` and records rate-related entries in `watch/news.json`. Only links on official government hosts are recorded.
+- New entries open an issue titled "New rate information on official websites", so the owner gets an e-mail.
+- The apps show the entries as alerts with links. They are **not** signed and carry **no rates**. A new schedule reaches the apps only after the owner checks it and publishes a signed rate pack with the Publish update tool.
+- Run it by hand: Actions → *Watch official rate pages* → *Run workflow*. Test: `node --test watch/watch.test.mjs`.
+

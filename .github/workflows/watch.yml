@@ -1,0 +1,61 @@
+# Every 6 hours: check the official rate-schedule pages of BWDB, PWD, LGED and RHD (watch/watch.mjs).
+# New entries go to watch/news.json, which the apps show as alerts with a link to the official page,
+# and an issue is opened so the owner gets an e-mail. Nothing here touches rates or the signed feed.
+name: Watch official rate pages
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check the official websites
+        run: node watch/watch.mjs
+
+      - name: Save the result
+        run: |
+          strip='del(.checked) | .sources |= map(del(.checked))'
+          changed=1
+          if git show HEAD:watch/news.json > /tmp/old.json 2>/dev/null; then
+            if [ "$(jq -S "$strip" /tmp/old.json)" = "$(jq -S "$strip" watch/news.json)" ]; then changed=0; fi
+          fi
+          # also refresh once a day, so the apps can show when the websites were last checked
+          if [ "$changed" = 1 ] || [ "$(date -u +%H)" = "00" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            git config user.name "rate-watch"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add watch/news.json
+            git commit -m "Rate watch $(date -u +%Y-%m-%dT%H:%MZ)" && git push || echo "nothing to commit"
+          fi
+
+      - name: Notify the owner of new entries
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(jq length watch/new-items.json)
+          if [ "$n" -gt 0 ]; then
+            {
+              echo "The automatic watch found $n new rate-related entr$( [ "$n" = 1 ] && echo y || echo ies ) on official websites."
+              echo "Check each one. If it is a newly approved rate schedule, prepare the rate pack and publish it with the Publish update tool."
+              echo
+              jq -r '.[] | "- **\(.department)** \(.date // "") – [\(.title)](\(.url)) (page: \(.page))"' watch/new-items.json
+            } > /tmp/body.md
+            gh issue create --title "New rate information on official websites ($n)" --body-file /tmp/body.md
+          fi

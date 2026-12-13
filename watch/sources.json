@@ -1,0 +1,10 @@
+{
+  "note": "Official pages where each department publishes its rate schedules. Checked every 6 hours by .github/workflows/watch.yml.",
+  "sources": [
+    { "id": "bwdb", "department": "BWDB", "name": "BWDB – কাজের মূল্য তালিকা (সিডিউল অফ রেট)", "url": "https://www.bwdb.gov.bd/archive-category/016", "parser": "bwdb-archive" },
+    { "id": "bwdb-notice", "department": "BWDB", "name": "BWDB – নোটিশ বোর্ড (রেট সংক্রান্ত)", "url": "https://www.bwdb.gov.bd/notice", "parser": "bwdb-archive" },
+    { "id": "rhd", "department": "RHD", "name": "RHD – রেট শিডিউল", "url": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374", "parser": "links" },
+    { "id": "pwd", "department": "PWD", "name": "PWD – Schedule of Rates", "url": "https://www.pwd.gov.bd/", "parser": "links" },
+    { "id": "lged", "department": "LGED", "name": "LGED – Schedule of Rates", "url": "https://www.lged.gov.bd/", "parser": "links" }
+  ]
+}
