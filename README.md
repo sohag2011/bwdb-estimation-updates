@@ -13,7 +13,7 @@ Served by GitHub Pages at `https://sohag2011.github.io/bwdb-estimation-updates/f
 | `feed.json.sig` | Ed25519 signature of `feed.json` by the owner's key. The apps reject a feed without a valid signature. |
 | `circulars/` | PDF of each rule / circular / guideline (estimation, estimate committee, e-GP/CPTU) |
 | `ratepacks/` | Rate-schedule packs (`ueem-rate-pack/1` JSON), one file per department and version |
-| `watch/` | Automatic watch of the official rate pages (BWDB, PWD, LGED, RHD): `sources.json`, `watch.mjs`, result `news.json` |
+| `watch/` | Automatic watch of the official rate pages (BWDB, PWD, LGED, RHD, Bangladesh Railway): `sources.json`, `watch.mjs`, result `news.json` |
 | `.github/workflows/watch.yml` | Runs the watch every 6 hours; opens an issue for each new find |
 | `.gitattributes` | Keeps every file byte-for-byte, so signatures and SHA-256 checks stay valid |
 

@@ -5,6 +5,7 @@
     { "id": "bwdb-notice", "department": "BWDB", "name": "BWDB – নোটিশ বোর্ড (রেট সংক্রান্ত)", "url": "https://www.bwdb.gov.bd/notice", "parser": "bwdb-archive" },
     { "id": "rhd", "department": "RHD", "name": "RHD – রেট শিডিউল", "url": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374", "parser": "links" },
     { "id": "pwd-sor", "department": "PWD", "name": "PWD – Schedule of Rates", "url": "https://ss.pwd.gov.bd/sor", "parser": "links" },
-    { "id": "lged", "department": "LGED", "name": "LGED – Schedule of Rates", "url": "https://www.lged.gov.bd/", "parser": "links" }
+    { "id": "lged", "department": "LGED", "name": "LGED – Schedule of Rates", "url": "https://www.lged.gov.bd/", "parser": "links" },
+    { "id": "railway-sor", "department": "Railway", "name": "Bangladesh Railway – Schedule of Rates", "url": "https://railway.gov.bd/pages/files/6919975d933eb65569ddc554", "parser": "links" }
   ]
 }

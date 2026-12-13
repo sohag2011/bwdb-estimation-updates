@@ -19,3 +19,11 @@ test('links: rate words in Bangla or English; other links ignored', () => {
   assert.deepEqual(r.map((x) => x.url), ['https://rhd.portal.gov.bd/a.pdf', 'https://rhd.portal.gov.bd/x.pdf']);
   assert.ok(RATE_RE.test('দর তফসিল') && RATE_RE.test('Schedule of Rates') && !RATE_RE.test('নিয়োগ বিজ্ঞপ্তি'));
 });
+
+test('portal file lists: the title is on the chip, the link inside it; ticket fares are not rates', () => {
+  const html = `<a href="/pages/files/1">টিকিটের মূল্য তালিকা (পূর্বাঞ্চল)</a>
+    <div class="chip" data-index="files-0" title='Schedule of Rates-2021 (Part 1)'> Schedule of Rates-20... <a title="Click here to download" href="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/x/b/V2Ministry/o/office-railway/2024/12/p1.pdf"><i></i></a></div>
+    <div class="chip" title='Annual report'><a href="https://railway.gov.bd/r.pdf"></a></div>`;
+  const r = parseLinks(html, 'https://railway.gov.bd/pages/files/6919975d933eb65569ddc554');
+  assert.deepEqual(r, [{ title: 'Schedule of Rates-2021 (Part 1)', date: undefined, url: 'https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/x/b/V2Ministry/o/office-railway/2024/12/p1.pdf' }]);
+});

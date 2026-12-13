@@ -16,9 +16,12 @@ export const OFFICIAL_HOSTS = [
   'pwd.gov.bd', 'www.pwd.gov.bd', 'pwd.portal.gov.bd', 'ss.pwd.gov.bd',
   'lged.gov.bd', 'www.lged.gov.bd', 'lged.portal.gov.bd',
   'rhd.gov.bd', 'www.rhd.gov.bd', 'rhd.portal.gov.bd',
+  'railway.gov.bd', 'www.railway.gov.bd',
   'objectstorage.ap-dcc-gazipur-1.oraclecloud15.com'
 ];
 
+/** Price lists that are not rates for works (railway ticket fares). */
+export const NOT_RATE_RE = /টিকিট|ticket|fare\b/i;
 export const RATE_RE = /schedule\s*of\s*rate|rate\s*schedule|\bSoR\b|basic\s*(element|material)|item\s*rate|রেট\s*শিডিউল|রেইট\s*শিডিউল|রেট\s*সিডিউল|সিডিউল\s*অব\s*রেট|দর\s*তফসিল|মূল্য\s*তালিকা|বাজার\s*দর|প্রাক্কলিত\s*দর|দর\s*হালনাগাদ|দর\s*নির্ধারণ|এলিমেন্ট\s*কোড/i;
 
 const BN = '০১২৩৪৫৬৭৮৯';
@@ -56,6 +59,14 @@ export function parseLinks(html, base) {
     const url = abs(m[1], base);
     if (!url || !official(url) || !t) continue;
     if (!RATE_RE.test(t) && !RATE_RE.test(decodeURIComponent(url))) continue;
+    if (NOT_RATE_RE.test(t)) continue;
+    out.push({ title: t.slice(0, 200), date: findDate(t), url });
+  }
+  // gov.bd portal file lists: <div class="chip" title='Schedule of Rates-2021 (Part 1)'> … <a href="….pdf">
+  for (const m of html.matchAll(/<div\b[^>]*class=["']chip["'][^>]*title=(["'])([^"']+)\1[^>]*>[\s\S]*?<a\b[^>]*href=["']([^"'#]+)["']/gi)) {
+    const t = text(m[2]);
+    const url = abs(m[3], base);
+    if (!url || !official(url) || !RATE_RE.test(t) || NOT_RATE_RE.test(t)) continue;
     out.push({ title: t.slice(0, 200), date: findDate(t), url });
   }
   return out;
