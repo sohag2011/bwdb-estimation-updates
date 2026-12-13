@@ -13,7 +13,7 @@ const MAX_ITEMS = 300;
 /** Only links on these official hosts are recorded (the apps apply the same list). */
 export const OFFICIAL_HOSTS = [
   'bwdb.gov.bd', 'www.bwdb.gov.bd', 'pani.bwdb.gov.bd',
-  'pwd.gov.bd', 'www.pwd.gov.bd', 'pwd.portal.gov.bd',
+  'pwd.gov.bd', 'www.pwd.gov.bd', 'pwd.portal.gov.bd', 'ss.pwd.gov.bd',
   'lged.gov.bd', 'www.lged.gov.bd', 'lged.portal.gov.bd',
   'rhd.gov.bd', 'www.rhd.gov.bd', 'rhd.portal.gov.bd',
   'objectstorage.ap-dcc-gazipur-1.oraclecloud15.com'

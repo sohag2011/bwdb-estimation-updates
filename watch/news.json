@@ -1,7 +1,7 @@
 {
   "format": 1,
   "note": "Automatic alerts from official websites. Not checked by the publisher; rates are added to the apps only through the signed feed.",
-  "checked": "2026-12-13T10:45:46.120Z",
+  "checked": "2026-12-13T10:57:23.366Z",
   "sources": [
     {
       "id": "bwdb",
@@ -9,7 +9,7 @@
       "name": "BWDB – কাজের মূল্য তালিকা (সিডিউল অফ রেট)",
       "url": "https://www.bwdb.gov.bd/archive-category/016",
       "ok": true,
-      "checked": "2026-12-13T10:45:46.120Z",
+      "checked": "2026-12-13T10:57:23.366Z",
       "entries": 27
     },
     {
@@ -18,7 +18,7 @@
       "name": "BWDB – নোটিশ বোর্ড (রেট সংক্রান্ত)",
       "url": "https://www.bwdb.gov.bd/notice",
       "ok": true,
-      "checked": "2026-12-13T10:45:46.120Z",
+      "checked": "2026-12-13T10:57:23.366Z",
       "entries": 32
     },
     {
@@ -27,17 +27,17 @@
       "name": "RHD – রেট শিডিউল",
       "url": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
       "ok": true,
-      "checked": "2026-12-13T10:45:46.120Z",
+      "checked": "2026-12-13T10:57:23.366Z",
       "entries": 8
     },
     {
-      "id": "pwd",
+      "id": "pwd-sor",
       "department": "PWD",
       "name": "PWD – Schedule of Rates",
-      "url": "https://www.pwd.gov.bd/",
-      "ok": false,
-      "checked": "2026-12-13T10:45:46.120Z",
-      "error": "fetch failed – DEPTH_ZERO_SELF_SIGNED_CERT – self-signed certificate"
+      "url": "https://ss.pwd.gov.bd/sor",
+      "ok": true,
+      "checked": "2026-12-13T10:57:23.366Z",
+      "entries": 9
     },
     {
       "id": "lged",
@@ -45,11 +45,101 @@
       "name": "LGED – Schedule of Rates",
       "url": "https://www.lged.gov.bd/",
       "ok": false,
-      "checked": "2026-12-13T10:45:46.120Z",
+      "checked": "2026-12-13T10:57:23.366Z",
       "error": "fetch failed – DEPTH_ZERO_SELF_SIGNED_CERT – self-signed certificate"
     }
   ],
   "items": [
+    {
+      "id": "28e82e889e3826a4",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "1. PWD Schedule of Rates 2022 Civil Works",
+      "url": "https://ss.pwd.gov.bd/sor/sordownload/1",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
+    {
+      "id": "b110633be2c6609c",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "2. PWD Schedule of Rates 2022 E/M Works",
+      "url": "https://ss.pwd.gov.bd/sor/sordownload/2",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
+    {
+      "id": "03f8ed3da513f5dc",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "3. PWD Schedule of Rates 2022 Retrofitting Works",
+      "url": "https://ss.pwd.gov.bd/sor/sordownload/3",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
+    {
+      "id": "e2ce28a438daed1e",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "4. PWD Schedule of Rates 2022 Civil Works",
+      "url": "https://ss.pwd.gov.bd/document/sor/PWDSoR2022-Revised-2.3.23-Website.pdf",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
+    {
+      "id": "7088b1eac6ec9cd8",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "5. PWD Schedule of Rates 2022 Retrofitting Works",
+      "url": "https://ss.pwd.gov.bd/document/sor/pwd_sor_retrofitting_rivised.pdf",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
+    {
+      "id": "14ccb34741311ffa",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "6. PWD Schedule of Rates 2022 E/M Works (Subhead-8: Lift & Escalator)",
+      "url": "https://ss.pwd.gov.bd/document/sor/211_2023_2024_em_works_revised.pdf",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
+    {
+      "id": "916e19e8b8b8bf24",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "7. PWD Schedule of Rates 2022 Civil Works",
+      "url": "https://ss.pwd.gov.bd/document/sor/Final_SoR_2022%20_2nd_Revised.pdf",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
+    {
+      "id": "ee012213140acf09",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "8. PWD Schedule of Rates 2022 E/M Works",
+      "url": "https://ss.pwd.gov.bd/document/sor/Pwd_Schedule_Of_Rates_EM_2nd_revised.pdf",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
+    {
+      "id": "9b4d3e5571554fbd",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "9. PWD Schedule Of Rates 2026, Part B: Electro-mechanical Works,",
+      "url": "https://ss.pwd.gov.bd/document/sor/Lift_escalator-2026.pdf",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-13T10:57:23.366Z",
+      "baseline": true
+    },
     {
       "id": "3bf53dc2d6130f32",
       "source": "bwdb-notice",
