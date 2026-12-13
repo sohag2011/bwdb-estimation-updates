@@ -1,0 +1,3 @@
+# The feed is signed byte-for-byte and every file is checked by SHA-256.
+# Git must never change line endings or encodings of these files.
+* -text

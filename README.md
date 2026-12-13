@@ -3,6 +3,8 @@
 Update feed for **BWDB Estimation Software_V1** (Windows) and the free Android rate-search app.
 This repository holds **public government content only**: rate schedules and circulars/guidelines on estimation. It holds no software code and no personal data.
 
+Served by GitHub Pages at `https://sohag2011.github.io/bwdb-estimation-updates/feed.json`.
+
 ## Layout
 
 | Path | Content |
@@ -10,18 +12,69 @@ This repository holds **public government content only**: rate schedules and cir
 | `feed.json` | List of all published updates (newest first) |
 | `feed.json.sig` | Ed25519 signature of `feed.json` by the owner's key. The apps reject a feed without a valid signature. |
 | `circulars/` | PDF of each rule / circular / guideline (estimation, estimate committee, e-GP/CPTU) |
-| `ratepacks/` | Rate-schedule packs (JSON), one file per department and version |
+| `ratepacks/` | Rate-schedule packs (`ueem-rate-pack/1` JSON), one file per department and version |
+| `.gitattributes` | Keeps every file byte-for-byte, so signatures and SHA-256 checks stay valid |
+
+## Feed format 1
+
+```json
+{
+  "format": 1,
+  "publisher": "BWDB Estimation Software",
+  "seq": 3,
+  "updated": "2026-12-20T09:00:00Z",
+  "items": [
+    {
+      "id": "circ-2026-12-10-cptu-2026-123",
+      "type": "circular",
+      "title": "CPTU circular on …",
+      "titleBn": "…",
+      "date": "2026-12-10",
+      "published": "2026-12-20T09:00:00Z",
+      "issuer": "CPTU",
+      "ref": "CPTU/2026/123",
+      "summary": "…",
+      "file": "circulars/circ-2026-12-10-cptu-2026-123.pdf",
+      "sha256": "<64 hex>",
+      "size": 123456
+    },
+    {
+      "id": "rp-bwdb-2027-07",
+      "type": "ratepack",
+      "title": "BWDB – Standard Schedule of Rates (2027-2028)",
+      "date": "2027-07-01",
+      "published": "…",
+      "department": "BWDB",
+      "financialYear": "2027-2028",
+      "packId": "bwdb-2027-07",
+      "file": "ratepacks/bwdb-2027-07.json",
+      "sha256": "<64 hex>",
+      "size": 987654
+    }
+  ]
+}
+```
+
+`feed.json.sig`: `{"v":1,"alg":"Ed25519","key":"owner-1","sig":"<base64url>"}`. It signs the exact bytes of `feed.json`.
+
+Rules the apps enforce:
+
+- The signature must match a public key built into the app (`owner-1`).
+- `seq` goes up by 1 with every publication. An app ignores a feed with a lower `seq` than one it already accepted, so an old feed cannot be replayed.
+- Each file is downloaded once, and its size and SHA-256 must equal the signed values. Otherwise it is not used and is tried again at the next check.
+- An `id` is never reused. An item that has been applied is not replaced. An item removed from the feed stays on users' devices, marked "withdrawn".
+- A rate pack is added to the Rate Library as a **new schedule**. Existing schedules and estimates are not changed.
 
 ## How the apps use it
 
-- The apps download `feed.json` and its signature every 6 hours. They do this at start-up and in the background on Android.
-- They verify the signature, then fetch any new item (checked by its SHA-256) and notify the user.
-- A new rate pack is added as a **new schedule version**. Older versions stay, so existing estimates are not changed.
+- The apps check the feed at start-up when a check is due, and every 6 hours while running. After a failed check (for example, offline) they retry after 1 hour.
+- They verify the signature, then fetch any new item and notify the user.
 
-## Publishing
+## Publishing (owner)
 
-1. Use the owner's "Publish update" tool, which signs with the owner's **private** key. That key never goes into this repository.
-2. Commit the files here.
-3. GitHub Pages serves them.
+1. Open `ueem/tools/publish-update/index.html` from the main repository on your own computer. Load the **private** key: the same file as the License Manager. That key never goes into this repository.
+2. Load the current feed, add the circular PDF or rate pack, then **Sign and download** the update package (.zip).
+3. Unzip the package. Then on GitHub use **Add file → Upload files**, drag everything inside the unzipped folder onto the page, and click **Commit changes**.
+4. After 1–2 minutes, use **Check the published feed** in the tool.
 
-> Status: structure only. The feed format is finalised together with the app-side code (see `ueem/docs/OWNER_DECISIONS_2026-12-13.md` in the main repository).
+> The current `feed.json` is the unsigned empty starting skeleton. The apps report "not signed" until the first publication with the tool.
