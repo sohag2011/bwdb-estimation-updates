@@ -1,7 +1,7 @@
 {
   "format": 1,
   "note": "Automatic alerts from official websites. Not checked by the publisher; rates are added to the apps only through the signed feed.",
-  "checked": "2026-12-17T00:06:57.051Z",
+  "checked": "2026-12-19T05:15:32.862Z",
   "sources": [
     {
       "id": "bwdb",
@@ -9,7 +9,7 @@
       "name": "BWDB – কাজের মূল্য তালিকা (সিডিউল অফ রেট)",
       "url": "https://www.bwdb.gov.bd/archive-category/016",
       "ok": true,
-      "checked": "2026-12-17T00:06:57.051Z",
+      "checked": "2026-12-19T05:15:32.862Z",
       "entries": 27
     },
     {
@@ -18,7 +18,7 @@
       "name": "BWDB – নোটিশ বোর্ড (রেট সংক্রান্ত)",
       "url": "https://www.bwdb.gov.bd/notice",
       "ok": true,
-      "checked": "2026-12-17T00:06:57.051Z",
+      "checked": "2026-12-19T05:15:32.862Z",
       "entries": 32
     },
     {
@@ -27,7 +27,7 @@
       "name": "RHD – রেট শিডিউল",
       "url": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
       "ok": true,
-      "checked": "2026-12-17T00:06:57.051Z",
+      "checked": "2026-12-19T05:15:32.862Z",
       "entries": 8
     },
     {
@@ -36,7 +36,7 @@
       "name": "PWD – Schedule of Rates",
       "url": "https://ss.pwd.gov.bd/sor",
       "ok": true,
-      "checked": "2026-12-17T00:06:57.051Z",
+      "checked": "2026-12-19T05:15:32.862Z",
       "entries": 9
     },
     {
@@ -45,8 +45,8 @@
       "name": "LGED – Schedule of Rates",
       "url": "https://www.lged.gov.bd/",
       "ok": false,
-      "checked": "2026-12-17T00:06:57.051Z",
-      "error": "fetch failed – DEPTH_ZERO_SELF_SIGNED_CERT – self-signed certificate"
+      "checked": "2026-12-19T05:15:32.862Z",
+      "error": "fetch failed – UND_ERR_CONNECT_TIMEOUT – Connect Timeout Error (attempted address: www.lged.gov.bd:443, timeout: 10000ms)"
     },
     {
       "id": "railway-sor",
@@ -54,7 +54,7 @@
       "name": "Bangladesh Railway – Schedule of Rates",
       "url": "https://railway.gov.bd/pages/files/6919975d933eb65569ddc554",
       "ok": true,
-      "checked": "2026-12-17T00:06:57.051Z",
+      "checked": "2026-12-19T05:15:32.862Z",
       "entries": 4
     }
   ],
