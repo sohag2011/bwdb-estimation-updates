@@ -1,7 +1,7 @@
 {
   "format": 1,
   "note": "Automatic alerts from official websites. Not checked by the publisher; rates are added to the apps only through the signed feed.",
-  "checked": "2026-12-19T12:12:41.594Z",
+  "checked": "2026-12-20T21:38:24.344Z",
   "sources": [
     {
       "id": "bwdb",
@@ -9,7 +9,7 @@
       "name": "BWDB – কাজের মূল্য তালিকা (সিডিউল অফ রেট)",
       "url": "https://www.bwdb.gov.bd/archive-category/016",
       "ok": true,
-      "checked": "2026-12-19T12:12:41.594Z",
+      "checked": "2026-12-20T21:38:24.344Z",
       "entries": 27
     },
     {
@@ -18,8 +18,8 @@
       "name": "BWDB – নোটিশ বোর্ড (রেট সংক্রান্ত)",
       "url": "https://www.bwdb.gov.bd/notice",
       "ok": true,
-      "checked": "2026-12-19T12:12:41.594Z",
-      "entries": 32
+      "checked": "2026-12-20T21:38:24.344Z",
+      "entries": 33
     },
     {
       "id": "rhd",
@@ -27,7 +27,7 @@
       "name": "RHD – রেট শিডিউল",
       "url": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
       "ok": true,
-      "checked": "2026-12-19T12:12:41.594Z",
+      "checked": "2026-12-20T21:38:24.344Z",
       "entries": 8
     },
     {
@@ -36,7 +36,7 @@
       "name": "PWD – Schedule of Rates",
       "url": "https://ss.pwd.gov.bd/sor",
       "ok": true,
-      "checked": "2026-12-19T12:12:41.594Z",
+      "checked": "2026-12-20T21:38:24.344Z",
       "entries": 9
     },
     {
@@ -45,7 +45,7 @@
       "name": "LGED – Schedule of Rates",
       "url": "https://www.lged.gov.bd/",
       "ok": false,
-      "checked": "2026-12-19T12:12:41.594Z",
+      "checked": "2026-12-20T21:38:24.344Z",
       "error": "fetch failed – DEPTH_ZERO_SELF_SIGNED_CERT – self-signed certificate"
     },
     {
@@ -54,11 +54,21 @@
       "name": "Bangladesh Railway – Schedule of Rates",
       "url": "https://railway.gov.bd/pages/files/6919975d933eb65569ddc554",
       "ok": true,
-      "checked": "2026-12-19T12:12:41.594Z",
+      "checked": "2026-12-20T21:38:24.344Z",
       "entries": 4
     }
   ],
   "items": [
+    {
+      "id": "6966f07fed2288d3",
+      "source": "bwdb-notice",
+      "department": "BWDB",
+      "title": "বাপাউবো রেট শিডিউল ২০২৬",
+      "date": "2026-11-19",
+      "url": "https://www.bwdb.gov.bd/archive/pdf/20256.pdf",
+      "page": "https://www.bwdb.gov.bd/notice",
+      "firstSeen": "2026-12-20T21:38:24.344Z"
+    },
     {
       "id": "29e8fcb0616efe7b",
       "source": "railway-sor",
