@@ -1,7 +1,7 @@
 {
   "format": 1,
   "note": "Automatic alerts from official websites. Not checked by the publisher; rates are added to the apps only through the signed feed.",
-  "checked": "2026-12-20T21:38:24.344Z",
+  "checked": "2026-12-21T05:43:09.201Z",
   "sources": [
     {
       "id": "bwdb",
@@ -9,7 +9,7 @@
       "name": "BWDB – কাজের মূল্য তালিকা (সিডিউল অফ রেট)",
       "url": "https://www.bwdb.gov.bd/archive-category/016",
       "ok": true,
-      "checked": "2026-12-20T21:38:24.344Z",
+      "checked": "2026-12-21T05:43:09.201Z",
       "entries": 27
     },
     {
@@ -18,7 +18,7 @@
       "name": "BWDB – নোটিশ বোর্ড (রেট সংক্রান্ত)",
       "url": "https://www.bwdb.gov.bd/notice",
       "ok": true,
-      "checked": "2026-12-20T21:38:24.344Z",
+      "checked": "2026-12-21T05:43:09.201Z",
       "entries": 33
     },
     {
@@ -27,8 +27,8 @@
       "name": "RHD – রেট শিডিউল",
       "url": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
       "ok": true,
-      "checked": "2026-12-20T21:38:24.344Z",
-      "entries": 8
+      "checked": "2026-12-21T05:43:09.201Z",
+      "entries": 9
     },
     {
       "id": "pwd-sor",
@@ -36,7 +36,7 @@
       "name": "PWD – Schedule of Rates",
       "url": "https://ss.pwd.gov.bd/sor",
       "ok": true,
-      "checked": "2026-12-20T21:38:24.344Z",
+      "checked": "2026-12-21T05:43:09.201Z",
       "entries": 9
     },
     {
@@ -45,7 +45,7 @@
       "name": "LGED – Schedule of Rates",
       "url": "https://www.lged.gov.bd/",
       "ok": false,
-      "checked": "2026-12-20T21:38:24.344Z",
+      "checked": "2026-12-21T05:43:09.201Z",
       "error": "fetch failed – DEPTH_ZERO_SELF_SIGNED_CERT – self-signed certificate"
     },
     {
@@ -54,11 +54,20 @@
       "name": "Bangladesh Railway – Schedule of Rates",
       "url": "https://railway.gov.bd/pages/files/6919975d933eb65569ddc554",
       "ok": true,
-      "checked": "2026-12-20T21:38:24.344Z",
+      "checked": "2026-12-21T05:43:09.201Z",
       "entries": 4
     }
   ],
   "items": [
+    {
+      "id": "fd64fa997ae0d896",
+      "source": "rhd",
+      "department": "RHD",
+      "title": "রেট শিডিউল ২০২৬",
+      "url": "https://rhd.portal.gov.bd/pages/files/6b28ad67cf0a32488d01598e",
+      "page": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
+      "firstSeen": "2026-12-21T05:43:09.201Z"
+    },
     {
       "id": "6966f07fed2288d3",
       "source": "bwdb-notice",
