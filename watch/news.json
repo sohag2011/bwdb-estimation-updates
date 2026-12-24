@@ -1,7 +1,7 @@
 {
   "format": 1,
   "note": "Automatic alerts from official websites. Not checked by the publisher; rates are added to the apps only through the signed feed.",
-  "checked": "2026-12-23T06:03:16.324Z",
+  "checked": "2026-12-24T13:55:30.948Z",
   "sources": [
     {
       "id": "bwdb",
@@ -9,7 +9,7 @@
       "name": "BWDB – কাজের মূল্য তালিকা (সিডিউল অফ রেট)",
       "url": "https://www.bwdb.gov.bd/archive-category/016",
       "ok": true,
-      "checked": "2026-12-23T06:03:16.324Z",
+      "checked": "2026-12-24T13:55:30.948Z",
       "entries": 28
     },
     {
@@ -18,7 +18,7 @@
       "name": "BWDB – নোটিশ বোর্ড (রেট সংক্রান্ত)",
       "url": "https://www.bwdb.gov.bd/notice",
       "ok": true,
-      "checked": "2026-12-23T06:03:16.324Z",
+      "checked": "2026-12-24T13:55:30.948Z",
       "entries": 33
     },
     {
@@ -27,7 +27,7 @@
       "name": "RHD – রেট শিডিউল",
       "url": "https://rhd.portal.gov.bd/pages/static-pages/6922e078933eb65569e27374",
       "ok": true,
-      "checked": "2026-12-23T06:03:16.324Z",
+      "checked": "2026-12-24T13:55:30.948Z",
       "entries": 9
     },
     {
@@ -36,8 +36,8 @@
       "name": "PWD – Schedule of Rates",
       "url": "https://ss.pwd.gov.bd/sor",
       "ok": true,
-      "checked": "2026-12-23T06:03:16.324Z",
-      "entries": 9
+      "checked": "2026-12-24T13:55:30.948Z",
+      "entries": 10
     },
     {
       "id": "lged",
@@ -45,7 +45,7 @@
       "name": "LGED – Schedule of Rates",
       "url": "https://www.lged.gov.bd/",
       "ok": false,
-      "checked": "2026-12-23T06:03:16.324Z",
+      "checked": "2026-12-24T13:55:30.948Z",
       "error": "fetch failed – DEPTH_ZERO_SELF_SIGNED_CERT – self-signed certificate"
     },
     {
@@ -54,11 +54,20 @@
       "name": "Bangladesh Railway – Schedule of Rates",
       "url": "https://railway.gov.bd/pages/files/6919975d933eb65569ddc554",
       "ok": true,
-      "checked": "2026-12-23T06:03:16.324Z",
+      "checked": "2026-12-24T13:55:30.948Z",
       "entries": 4
     }
   ],
   "items": [
+    {
+      "id": "5d2c5c234b603230",
+      "source": "pwd-sor",
+      "department": "PWD",
+      "title": "10. PWD Schedule of Rates 2026 Civil Works",
+      "url": "https://ss.pwd.gov.bd/document/sor/PWD_SoR_2026_for_Civil_Works2.pdf",
+      "page": "https://ss.pwd.gov.bd/sor",
+      "firstSeen": "2026-12-24T13:55:30.948Z"
+    },
     {
       "id": "fd64fa997ae0d896",
       "source": "rhd",
